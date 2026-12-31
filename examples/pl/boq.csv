@@ -1,0 +1,13 @@
+item_id,category,description,unit,quantity,material_unit_cost,labor_unit_cost,other_unit_cost
+PRE-01,Przygotowanie,Zabezpieczenie i przygotowanie terenu,kpl.,1,220,780,50
+PRE-02,Przygotowanie,Demontaż istniejącej podłogi,m²,180,4,9,1
+FIN-01,Wykończenie,Przygotowanie i malowanie ścian,m²,250,5,7,0
+FIN-02,Wykończenie,Podłoga warstwowa,m²,100,32,13,0
+FIN-03,Wykończenie,Ściana dekoracyjna recepcji,m²,25,70,30,8
+ELE-01,Instalacje elektryczne,Oprawy LED,szt.,20,50,25,0
+ELE-02,Instalacje elektryczne,Wymiana gniazd,szt.,30,14,12,2
+ELE-03,Instalacje elektryczne,Sterowanie oświetleniem,kpl.,1,450,300,50
+FIN-04,Wykończenie,Listwy przypodłogowe,m,120,12,6,1
+FIN-05,Wykończenie,Renowacja drzwi,szt.,12,38,62,5
+HND-01,Odbiór,Sprzątanie końcowe,kpl.,1,100,540,80
+HND-02,Odbiór,Przegląd i odbiór,kpl.,1,0,350,50

@@ -1,0 +1,13 @@
+item_id,category,description,unit,quantity,material_unit_cost,labor_unit_cost,other_unit_cost
+PRE-01,Preparation,Protection and site preparation,lot,1,220,780,50
+PRE-02,Preparation,Removal of existing flooring,m²,180,4,9,1
+FIN-01,Finishes,Wall preparation and painting,m²,250,5,7,0
+FIN-02,Finishes,Engineered flooring,m²,100,32,13,0
+FIN-03,Finishes,Reception feature wall,m²,25,70,30,8
+ELE-01,Electrical,LED light fixtures,pcs,20,50,25,0
+ELE-02,Electrical,Socket replacement,pcs,30,14,12,2
+ELE-03,Electrical,Lighting controls,lot,1,450,300,50
+FIN-04,Finishes,Guestroom skirting,m,120,12,6,1
+FIN-05,Finishes,Door refinishing,pcs,12,38,62,5
+HND-01,Handover,Final cleanup,lot,1,100,540,80
+HND-02,Handover,Inspection and handover,lot,1,0,350,50
